@@ -23,7 +23,7 @@ Idioma del examen: `English`
 
 | Evaluación | Fecha | Aciertos | Total | % | Acción de mejora |
 |---|---|---:|---:|---:|---|
-| Diagnóstico | | | 20 | | |
+| Diagnóstico | 2026-06-21 | 19 | 20 | 95% | Repasar upstream vs downstream |
 | Checkpoint 1 | | | 10 | | |
 | Checkpoint 2 | | | 10 | | |
 | Checkpoint 3–4 | | | 10 | | |
@@ -38,6 +38,7 @@ Idioma del examen: `English`
 | Fecha | Dominio | Confusión | Respuesta correcta explicada con mis palabras | Revisión |
 |---|---|---|---|---|
 | | | | | |
+| 2026-06-21 | Lakeflow Jobs / English | Confundí upstream con una tarea posterior | Upstream es la dependencia anterior; downstream es la tarea posterior que consume o espera su resultado. | Semana 7 |
 
 ## Semáforo por dominio
 

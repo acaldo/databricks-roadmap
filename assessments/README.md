@@ -10,6 +10,8 @@ Todo el contenido es original y está alineado por objetivos con el exam guide; 
 4. Revisión dirigida de 48 horas.
 5. `mock-02.md`: 45 preguntas, 90 minutos.
 
+Revisión individual disponible: [Week 01 — diagnóstico razonado](diagnostic-review-week-01.md).
+
 No abras un archivo `*-answers.md` hasta finalizar. Registra cada error en `PROGRESS.md` clasificándolo como: desconocimiento, lectura, sintaxis, confusión de producto o gestión del tiempo.
 
 ## Puntuación

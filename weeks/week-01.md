@@ -9,6 +9,7 @@ Workspace, notebook, SQL warehouse/serverless compute, catalog, schema, table; d
 1. Completa `docs/setup-free-edition.md`.
 2. Ejecuta `labs/01_first_delta.py`.
 3. Resuelve el diagnóstico de `assessments/diagnostic.md` sin consultar material.
+4. Después de responder, estudia `assessments/diagnostic-review-week-01.md` y registra el único concepto fallado.
 
 ## Explain
 
