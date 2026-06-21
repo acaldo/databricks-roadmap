@@ -1,0 +1,29 @@
+bundle:
+  name: dea_associate_capstone
+
+include:
+  - resources/*.yml
+
+variables:
+  catalog:
+    description: Unity Catalog catalog used by the capstone
+    default: workspace
+  schema:
+    description: Target schema for the selected environment
+    default: dea_capstone_dev
+
+workspace:
+  root_path: /Workspace/Users/${workspace.current_user.userName}/.bundle/${bundle.name}/${bundle.target}
+
+targets:
+  dev:
+    default: true
+    mode: development
+    variables:
+      catalog: workspace
+      schema: dea_capstone_dev
+  prod:
+    mode: production
+    variables:
+      catalog: workspace
+      schema: dea_capstone_prod
